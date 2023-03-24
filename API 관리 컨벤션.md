@@ -178,6 +178,7 @@ React Query Wrapper Hook은,
 
 1. 해당 엔드포인트의 각 메소드에 대한 React Query Hook을 작성합니다.
     - React Query Hook의 네이밍은 \_+[Axios Promise Generator명]을 따릅니다.
+    - 스키마 타입을 지정한 Axios Promise Generator를 QueryFn/MutateFn 으로 사용하므로 응답 타입은 자동 추론됩니다.
 2. 모든 Hook을 모아 객체 형태로 반환합니다.
 
 ```typescript
@@ -213,9 +214,6 @@ export const useSurveys = () => {
 #### 2. React Query Wrapper Hook 사용법
 
 컴포넌트단에서 다음과 같이 사용합니다.
-
-스키마 타입을 지정한 Axios Promise Generator를 QueryFn/MutateFn 으로 넘겨줬으므로,  
-응답 타입은 자동 추론됩니다.
 
 ```jsx
 // src/components/pages/surveys/SurveysPage.tsx
