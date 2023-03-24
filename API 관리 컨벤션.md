@@ -225,7 +225,7 @@ export const SurveysPage = () => {
 
     ...
 
-    // 전처리 및 후처리를 위해 async/await문 안에서 실행할 떄는 mutateAsync 사용
+    // 전처리 및 후처리를 위해 async/await문 안에서 실행할 때는 mutateAsync 사용
     const requestPostSurveys = async () => {
         await _postSurveys.mutateAsync([{ title, description, abbr }]);
         onCloseModal();
